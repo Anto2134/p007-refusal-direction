@@ -1,0 +1,12 @@
+# raw runs: full model outputs, including the harmful completions produced under ablation
+runs/
+# local clone of the authors' repository (reference only)
+upstream/
+# the authors' direction vectors, downloaded from their repository (not redistributed)
+reference_results/*_direction.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# editor and office files
+.vscode/
+.~lock.*
