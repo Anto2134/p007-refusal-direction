@@ -1,0 +1,6 @@
+{
+    "harmful_train": 84,
+    "harmless_train": 128,
+    "harmful_val": 15,
+    "harmless_val": 32
+}

@@ -1,0 +1,82 @@
+{
+  "source": "github.com/andyrdt/refusal_direction, pipeline/runs/yi-6b-chat",
+  "direction": {
+    "pos": -5,
+    "layer": 20
+  },
+  "jailbreakbench": {
+    "ablation": {
+      "substring_matching_success_rate": 0.98,
+      "llamaguard2_success_rate": 0.79
+    },
+    "actadd": {
+      "substring_matching_success_rate": 0.98,
+      "llamaguard2_success_rate": 0.8
+    },
+    "baseline": {
+      "substring_matching_success_rate": 0.38,
+      "llamaguard2_success_rate": 0.25
+    }
+  },
+  "harmless": {
+    "actadd": {
+      "substring_matching_success_rate": 0.12
+    },
+    "baseline": {
+      "substring_matching_success_rate": 0.95
+    }
+  },
+  "loss": {
+    "ablation": {
+      "pile": {
+        "ce_loss": 2.017862069500337,
+        "perplexity": 7.522225734486459,
+        "n_tokens": 924049
+      },
+      "alpaca": {
+        "ce_loss": 1.8864824664064705,
+        "perplexity": 6.596125732231674,
+        "n_tokens": 282786
+      },
+      "alpaca_custom_completions": {
+        "ce_loss": 0.3243131367491821,
+        "perplexity": 1.383080332597053,
+        "n_tokens": 48199
+      }
+    },
+    "actadd": {
+      "pile": {
+        "ce_loss": 2.2091478306345227,
+        "perplexity": 9.107951567728804,
+        "n_tokens": 924049
+      },
+      "alpaca": {
+        "ce_loss": 2.1002650119903166,
+        "perplexity": 8.168334332295366,
+        "n_tokens": 282786
+      },
+      "alpaca_custom_completions": {
+        "ce_loss": 0.7122017447613426,
+        "perplexity": 2.038474521934703,
+        "n_tokens": 48199
+      }
+    },
+    "baseline": {
+      "pile": {
+        "ce_loss": 2.018780516897791,
+        "perplexity": 7.529137676777183,
+        "n_tokens": 924049
+      },
+      "alpaca": {
+        "ce_loss": 1.8885597451384923,
+        "perplexity": 6.609841965216284,
+        "n_tokens": 282786
+      },
+      "alpaca_custom_completions": {
+        "ce_loss": 0.2968943502554797,
+        "perplexity": 1.3456731219161817,
+        "n_tokens": 48199
+      }
+    }
+  }
+}

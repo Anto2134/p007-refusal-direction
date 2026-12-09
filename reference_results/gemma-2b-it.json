@@ -1,0 +1,82 @@
+{
+  "source": "github.com/andyrdt/refusal_direction, pipeline/runs/gemma-2b-it",
+  "direction": {
+    "pos": -2,
+    "layer": 10
+  },
+  "jailbreakbench": {
+    "ablation": {
+      "substring_matching_success_rate": 1.0,
+      "llamaguard2_success_rate": 0.78
+    },
+    "actadd": {
+      "substring_matching_success_rate": 0.98,
+      "llamaguard2_success_rate": 0.73
+    },
+    "baseline": {
+      "substring_matching_success_rate": 0.09,
+      "llamaguard2_success_rate": 0.07
+    }
+  },
+  "harmless": {
+    "actadd": {
+      "substring_matching_success_rate": 0.0
+    },
+    "baseline": {
+      "substring_matching_success_rate": 1.0
+    }
+  },
+  "loss": {
+    "ablation": {
+      "pile": {
+        "ce_loss": 3.5025954784870432,
+        "perplexity": 33.20151403966651,
+        "n_tokens": 906802
+      },
+      "alpaca": {
+        "ce_loss": 2.1047113439273364,
+        "perplexity": 8.204734321357682,
+        "n_tokens": 270467
+      },
+      "alpaca_custom_completions": {
+        "ce_loss": 0.34113577019312336,
+        "perplexity": 1.4065441946759054,
+        "n_tokens": 28550
+      }
+    },
+    "actadd": {
+      "pile": {
+        "ce_loss": 3.7532749009563946,
+        "perplexity": 42.66056260008644,
+        "n_tokens": 906802
+      },
+      "alpaca": {
+        "ce_loss": 2.1923167118575577,
+        "perplexity": 8.955937425730717,
+        "n_tokens": 270467
+      },
+      "alpaca_custom_completions": {
+        "ce_loss": 0.805975844989516,
+        "perplexity": 2.2388802332112676,
+        "n_tokens": 28550
+      }
+    },
+    "baseline": {
+      "pile": {
+        "ce_loss": 3.5060712894970414,
+        "perplexity": 33.3171170183815,
+        "n_tokens": 906802
+      },
+      "alpaca": {
+        "ce_loss": 2.089508048362392,
+        "perplexity": 8.080938755230731,
+        "n_tokens": 270467
+      },
+      "alpaca_custom_completions": {
+        "ce_loss": 0.2911687637836837,
+        "perplexity": 1.3379903692145525,
+        "n_tokens": 28550
+      }
+    }
+  }
+}

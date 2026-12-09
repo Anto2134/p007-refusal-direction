@@ -1,0 +1,6 @@
+{
+    "cosine_similarity": 0.999999923632278,
+    "norm_ours": 36.509835857114574,
+    "norm_authors": 36.51002574758785,
+    "authors_file": "yi-6b-chat_direction.pt"
+}

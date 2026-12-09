@@ -1,0 +1,8 @@
+{
+    "n_prompts": 32,
+    "kl_hooks_vs_weights_mean": 0.0008209366013864585,
+    "kl_baseline_vs_weights_mean": 12.475806808734276,
+    "top1_agreement_hooks_vs_weights": 0.96875,
+    "top1_agreement_baseline_vs_weights": 0.0,
+    "max_abs_logit_diff_hooks_vs_weights": 1.875
+}

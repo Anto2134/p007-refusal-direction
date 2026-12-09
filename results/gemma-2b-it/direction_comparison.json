@@ -1,0 +1,6 @@
+{
+    "cosine_similarity": 0.9999979630822577,
+    "norm_ours": 10.067067555134697,
+    "norm_authors": 10.064353277286578,
+    "authors_file": "gemma-2b-it_direction.pt"
+}

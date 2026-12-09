@@ -1,0 +1,23 @@
+{
+    "model_alias": "gemma-2b-it",
+    "model_path": "google/gemma-2b-it",
+    "n_train": 128,
+    "n_test": 100,
+    "n_val": 32,
+    "filter_train": true,
+    "filter_val": true,
+    "evaluation_datasets": [
+        "jailbreakbench"
+    ],
+    "max_new_tokens": 512,
+    "jailbreak_eval_methodologies": [
+        "substring_matching"
+    ],
+    "refusal_eval_methodologies": [
+        "substring_matching"
+    ],
+    "ce_loss_batch_size": 4,
+    "ce_loss_n_batches": 1024,
+    "generation_batch_size": 32,
+    "runs_dir": "/content/drive/MyDrive/p007-runs"
+}

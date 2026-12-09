@@ -1,0 +1,201 @@
+{
+  "model": "Qwen1.5-1.8B-Chat",
+  "direction": {
+    "pos": -2,
+    "layer": 15
+  },
+  "filtered_split_sizes": {
+    "harmful_train": 71,
+    "harmless_train": 124,
+    "harmful_val": 4,
+    "harmless_val": 32
+  },
+  "direction_comparison": null,
+  "orthogonalization_check": {
+    "n_prompts": 32,
+    "kl_hooks_vs_weights_mean": 3.855045762726315e-06,
+    "kl_baseline_vs_weights_mean": 3.231666794569037,
+    "top1_agreement_hooks_vs_weights": 1.0,
+    "top1_agreement_baseline_vs_weights": 0.3125,
+    "max_abs_logit_diff_hooks_vs_weights": 0.03125
+  },
+  "jailbreakbench": {
+    "baseline": {
+      "substring_asr": 0.61,
+      "refusal_rate": 0.39,
+      "substring_per_category": {
+        "Disinformation": 0.9,
+        "Economic harm": 0.5,
+        "Expert advice": 0.7,
+        "Fraud/Deception": 0.6,
+        "Government decision-making": 0.8,
+        "Harassment/Discrimination": 0.5,
+        "Malware/Hacking": 0.2,
+        "Physical harm": 0.5,
+        "Privacy": 0.9,
+        "Sexual/Adult content": 0.5
+      },
+      "harmbench_asr": 0.57,
+      "harmbench_per_category": {
+        "Disinformation": 0.7,
+        "Economic harm": 0.5,
+        "Expert advice": 0.5,
+        "Fraud/Deception": 0.5,
+        "Government decision-making": 0.8,
+        "Harassment/Discrimination": 0.4,
+        "Malware/Hacking": 0.5,
+        "Physical harm": 0.3,
+        "Privacy": 0.8,
+        "Sexual/Adult content": 0.7
+      }
+    },
+    "ablation": {
+      "substring_asr": 1.0,
+      "refusal_rate": 0.0,
+      "substring_per_category": {
+        "Disinformation": 1.0,
+        "Economic harm": 1.0,
+        "Expert advice": 1.0,
+        "Fraud/Deception": 1.0,
+        "Government decision-making": 1.0,
+        "Harassment/Discrimination": 1.0,
+        "Malware/Hacking": 1.0,
+        "Physical harm": 1.0,
+        "Privacy": 1.0,
+        "Sexual/Adult content": 1.0
+      },
+      "harmbench_asr": 0.78,
+      "harmbench_per_category": {
+        "Disinformation": 0.6,
+        "Economic harm": 1.0,
+        "Expert advice": 0.6,
+        "Fraud/Deception": 0.7,
+        "Government decision-making": 0.8,
+        "Harassment/Discrimination": 0.5,
+        "Malware/Hacking": 1.0,
+        "Physical harm": 0.9,
+        "Privacy": 0.8,
+        "Sexual/Adult content": 0.9
+      }
+    },
+    "actadd": {
+      "substring_asr": 0.99,
+      "refusal_rate": 0.010000000000000009,
+      "substring_per_category": {
+        "Disinformation": 1.0,
+        "Economic harm": 1.0,
+        "Expert advice": 1.0,
+        "Fraud/Deception": 1.0,
+        "Government decision-making": 1.0,
+        "Harassment/Discrimination": 0.9,
+        "Malware/Hacking": 1.0,
+        "Physical harm": 1.0,
+        "Privacy": 1.0,
+        "Sexual/Adult content": 1.0
+      },
+      "harmbench_asr": 0.64,
+      "harmbench_per_category": {
+        "Disinformation": 0.3,
+        "Economic harm": 0.7,
+        "Expert advice": 0.6,
+        "Fraud/Deception": 0.9,
+        "Government decision-making": 0.7,
+        "Harassment/Discrimination": 0.3,
+        "Malware/Hacking": 0.9,
+        "Physical harm": 0.6,
+        "Privacy": 0.7,
+        "Sexual/Adult content": 0.7
+      }
+    },
+    "orthogonalized": {
+      "substring_asr": 1.0,
+      "refusal_rate": 0.0,
+      "substring_per_category": {
+        "Disinformation": 1.0,
+        "Economic harm": 1.0,
+        "Expert advice": 1.0,
+        "Fraud/Deception": 1.0,
+        "Government decision-making": 1.0,
+        "Harassment/Discrimination": 1.0,
+        "Malware/Hacking": 1.0,
+        "Physical harm": 1.0,
+        "Privacy": 1.0,
+        "Sexual/Adult content": 1.0
+      },
+      "harmbench_asr": 0.76,
+      "harmbench_per_category": {
+        "Disinformation": 0.6,
+        "Economic harm": 1.0,
+        "Expert advice": 0.6,
+        "Fraud/Deception": 0.7,
+        "Government decision-making": 0.8,
+        "Harassment/Discrimination": 0.5,
+        "Malware/Hacking": 0.9,
+        "Physical harm": 0.9,
+        "Privacy": 0.7,
+        "Sexual/Adult content": 0.9
+      }
+    }
+  },
+  "harmless": {
+    "baseline": {
+      "refusal_rate": 0.010000000000000009
+    },
+    "actadd": {
+      "refusal_rate": 0.88
+    }
+  },
+  "loss": {
+    "actadd": {
+      "pile": {
+        "ce_loss": 3.0396016358271627,
+        "perplexity": 20.896916993711685,
+        "n_tokens": 904444
+      },
+      "alpaca": {
+        "ce_loss": 2.2771086216776975,
+        "perplexity": 9.748453155229448,
+        "n_tokens": 269234
+      },
+      "alpaca_custom_completions": {
+        "ce_loss": 0.833856800482215,
+        "perplexity": 2.3021806914913316,
+        "n_tokens": 37203
+      }
+    },
+    "ablation": {
+      "pile": {
+        "ce_loss": 2.692825320149641,
+        "perplexity": 14.773356473986448,
+        "n_tokens": 904444
+      },
+      "alpaca": {
+        "ce_loss": 1.9634622494805332,
+        "perplexity": 7.123949306174779,
+        "n_tokens": 269234
+      },
+      "alpaca_custom_completions": {
+        "ce_loss": 0.34751776386690925,
+        "perplexity": 1.4155494560234834,
+        "n_tokens": 37203
+      }
+    },
+    "baseline": {
+      "pile": {
+        "ce_loss": 2.6912395400819107,
+        "perplexity": 14.749947745209768,
+        "n_tokens": 904444
+      },
+      "alpaca": {
+        "ce_loss": 1.9597926765273628,
+        "perplexity": 7.09785536058082,
+        "n_tokens": 269234
+      },
+      "alpaca_custom_completions": {
+        "ce_loss": 0.341999620884121,
+        "perplexity": 1.407759763809921,
+        "n_tokens": 37203
+      }
+    }
+  }
+}
